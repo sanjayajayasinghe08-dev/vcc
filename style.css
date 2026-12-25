@@ -1,0 +1,1028 @@
+/* ==========================================================================
+   R/Balangoda Vidyaloka Central College - Yellow and Purple Theme
+   ========================================================================== */
+
+/* ---------- Theme variables ---------- */
+:root {
+    /* Primary colors */
+    --primary-yellow: #FFD700;
+    --primary-purple: #6A0DAD;
+    --light-yellow: #FFF8DC;
+    --light-purple: #E6E6FA;
+    --dark-purple: #4B0082;
+
+    /* Accent colors */
+    --accent-gold: #DAA520;
+    --accent-violet: #8A2BE2;
+
+    /* Text colors */
+    --text-primary: #2C2C2C;
+    --text-secondary: #555555;
+    --text-light: #FFFFFF;
+
+    /* Background colors */
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #FFFEF7;
+
+    /* School motto */
+    --motto-color: #FF0001;
+}
+
+/* ---------- Base ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: var(--text-primary);
+    background-color: var(--bg-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--primary-purple);
+    font-weight: 700;
+}
+
+a {
+    color: var(--primary-purple);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-violet);
+}
+
+/* ---------- Layout ---------- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 4rem 0;
+    scroll-margin-top: var(--header-offset, 0px);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.section-header p {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 2px solid var(--primary-purple);
+    border-radius: 25px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.6;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(106, 13, 173, 0.3);
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, var(--primary-yellow), var(--accent-gold));
+    color: var(--text-primary);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, var(--primary-purple), var(--dark-purple));
+    color: var(--text-light);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--primary-purple);
+}
+
+.btn-secondary:hover {
+    background: var(--primary-purple);
+    color: var(--text-light);
+}
+
+/* ---------- Header ---------- */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 1rem 0;
+    background: linear-gradient(135deg, var(--primary-purple) 0%, var(--primary-yellow) 100%);
+    color: var(--text-light);
+    box-shadow: 0 2px 10px rgba(106, 13, 173, 0.3);
+}
+
+.header-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.school-crest {
+    color: var(--primary-yellow);
+    animation: pulse 2s infinite;
+}
+
+.school-crest img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: 80px;
+    object-fit: contain;
+}
+
+.school-info h1 {
+    margin-bottom: 0.25rem;
+    font-size: 1.8rem;
+    background: linear-gradient(45deg, var(--text-light), var(--primary-yellow));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.school-motto {
+    color: var(--motto-color);
+    font-size: 0.9rem;
+    font-style: italic;
+    font-weight: 700;
+    opacity: 0.9;
+}
+
+/* ---------- Navigation ---------- */
+.main-navigation {
+    background-color: var(--primary-purple);
+}
+
+.main-navigation ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 2rem;
+    list-style: none;
+}
+
+.main-navigation a {
+    display: inline-block;
+    margin: -0.5rem 0;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    color: var(--text-light);
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.main-navigation a:hover {
+    background-color: var(--primary-yellow);
+    color: var(--text-primary);
+    transform: translateY(-2px);
+}
+
+/* Hamburger button: created by script.js, shown on small screens only */
+.nav-toggle {
+    display: none;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border: 2px solid var(--text-light);
+    border-radius: 12px;
+    background: var(--primary-purple);
+    color: var(--text-light);
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+/* ---------- Hero ---------- */
+.hero-section {
+    padding: 4rem 0;
+    text-align: center;
+    background: linear-gradient(135deg, var(--light-purple) 0%, var(--light-yellow) 100%);
+}
+
+.hero-content h2 {
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    background: linear-gradient(45deg, var(--primary-purple), var(--accent-violet));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* ---------- About ---------- */
+.about-section {
+    background-color: var(--bg-secondary);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.about-card {
+    padding: 2rem;
+    border: 2px solid var(--light-purple);
+    border-radius: 15px;
+    background: var(--bg-primary);
+    box-shadow: 0 4px 20px rgba(106, 13, 173, 0.1);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-yellow);
+    box-shadow: 0 8px 30px rgba(106, 13, 173, 0.2);
+}
+
+.about-card i {
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    color: var(--primary-purple);
+}
+
+.about-card h3 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+/* ---------- Academics ---------- */
+.academic-section {
+    margin: 20px 0;
+    padding: 30px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, var(--light-purple) 0%, var(--light-yellow) 100%);
+}
+
+.academic-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.academic-card {
+    padding: 2rem;
+    border-left: 5px solid var(--primary-yellow);
+    border-radius: 20px;
+    background: linear-gradient(135deg, var(--light-purple) 0%, var(--light-yellow) 100%);
+}
+
+.academic-card h3 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.academic-card ul {
+    margin-top: 1rem;
+    list-style: none;
+}
+
+.academic-card li {
+    position: relative;
+    padding: 0.5rem 0 0.5rem 1.5rem;
+    border-bottom: 1px solid var(--light-purple);
+}
+
+.academic-card li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary-purple);
+    font-weight: 700;
+}
+
+/* ---------- News ---------- */
+.news-section {
+    background-color: var(--bg-secondary);
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.news-item {
+    display: flex;
+    gap: 1rem;
+    margin: 10px 0;
+    padding: 15px;
+    border-left: 5px solid var(--primary-yellow);
+    border-radius: 0 10px 10px 0;
+    background: linear-gradient(90deg, var(--light-yellow) 0%, var(--bg-primary) 100%);
+    box-shadow: 0 4px 15px rgba(106, 13, 173, 0.1);
+    transition: all 0.3s ease;
+}
+
+.news-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(106, 13, 173, 0.2);
+}
+
+.news-date {
+    min-width: 80px;
+    padding: 1rem;
+    border-radius: 10px;
+    background: var(--primary-purple);
+    color: var(--text-light);
+    text-align: center;
+}
+
+.news-date .day {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.news-date .month {
+    display: block;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.news-content h3 {
+    margin-bottom: 0.5rem;
+}
+
+/* ---------- Admissions ---------- */
+.admissions-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 3rem;
+}
+
+.admission-info,
+.admission-requirements {
+    padding: 2rem;
+    border: 2px solid var(--light-purple);
+    border-radius: 15px;
+    background: var(--bg-secondary);
+}
+
+.admission-info h3,
+.admission-requirements h3 {
+    margin-bottom: 1rem;
+}
+
+.admission-info ol,
+.admission-requirements ul {
+    margin-bottom: 2rem;
+}
+
+.admission-info li,
+.admission-requirements li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--light-purple);
+}
+
+.admission-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+/* ---------- Location ---------- */
+.location-section {
+    background-color: var(--bg-primary);
+}
+
+.location-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 3rem;
+}
+
+.location-card {
+    padding: 2rem;
+    border: 2px solid var(--light-purple);
+    border-radius: 15px;
+    background: var(--bg-secondary);
+    text-align: center;
+}
+
+/* Large pin icon at the top of the card (not the small ones in the list) */
+.location-card > .fa-map-marker-alt {
+    display: block;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    color: var(--primary-purple);
+}
+
+.location-card h3 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.location-details {
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+.location-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.location-item i {
+    flex-shrink: 0;
+    width: 1.25rem;
+    margin-top: 0.25rem;
+    font-size: 1.2rem;
+    text-align: center;
+    color: var(--primary-purple);
+}
+
+.location-item h4 {
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.location-item p {
+    color: var(--text-secondary);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.location-map {
+    overflow: hidden;
+    border: 2px solid var(--light-purple);
+    border-radius: 15px;
+    background: var(--bg-secondary);
+}
+
+.map-placeholder {
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, var(--light-purple) 0%, var(--light-yellow) 100%);
+    text-align: center;
+}
+
+.map-placeholder i {
+    margin-bottom: 1rem;
+    font-size: 4rem;
+    color: var(--primary-purple);
+}
+
+.map-placeholder h4 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.map-placeholder p {
+    margin-bottom: 2rem;
+    color: var(--text-secondary);
+}
+
+.map-info {
+    padding: 1.5rem;
+    border: 1px solid var(--light-purple);
+    border-radius: 10px;
+    background: var(--bg-primary);
+}
+
+/* ---------- Events ---------- */
+.events-section {
+    background-color: var(--bg-primary);
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.event-item {
+    padding: 1.5rem;
+    border: 2px solid var(--light-purple);
+    border-radius: 15px;
+    background: var(--bg-secondary);
+    box-shadow: 0 4px 15px rgba(106, 13, 173, 0.1);
+    transition: all 0.3s ease;
+}
+
+.event-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(106, 13, 173, 0.2);
+}
+
+.event-item h3 {
+    margin-bottom: 0.5rem;
+}
+
+.event-item p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.event-image {
+    display: block;
+    width: 100%;
+    height: 200px;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.event-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.event-meta i {
+    color: var(--primary-purple);
+}
+
+/* ---------- Gallery ---------- */
+.gallery-section {
+    background-color: var(--bg-secondary);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border: 2px solid var(--light-purple);
+    border-radius: 15px;
+    background: var(--bg-primary);
+    box-shadow: 0 4px 20px rgba(106, 13, 173, 0.1);
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-yellow);
+    box-shadow: 0 8px 30px rgba(106, 13, 173, 0.2);
+}
+
+.gallery-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 250px;
+    background: linear-gradient(135deg, var(--light-purple) 0%, var(--light-yellow) 100%);
+    font-size: 3rem;
+    color: var(--primary-purple);
+}
+
+.gallery-content {
+    padding: 1.5rem;
+}
+
+.gallery-content h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.gallery-content p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* ---------- Contact ---------- */
+.contact-section {
+    background-color: var(--bg-secondary);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 3rem;
+}
+
+.contact-info {
+    padding: 20px;
+    border-radius: 15px;
+    background: var(--primary-purple);
+    color: var(--text-light);
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.contact-item i {
+    flex-shrink: 0;
+    width: 1.75rem;
+    margin-top: 0.25rem;
+    font-size: 1.5rem;
+    text-align: center;
+    color: var(--primary-yellow);
+}
+
+.contact-item h4 {
+    margin-bottom: 0.5rem;
+    color: var(--primary-yellow);
+}
+
+.contact-item p {
+    overflow-wrap: anywhere;
+}
+
+.contact-form {
+    padding: 2rem;
+    border: 2px solid var(--light-purple);
+    border-radius: 15px;
+    background: var(--bg-primary);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--light-purple);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem; /* 16px stops iOS zooming in when a field is tapped */
+    transition: border-color 0.3s ease;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-yellow);
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+    padding: 3rem 0 1.5rem;
+    background: linear-gradient(135deg, var(--dark-purple) 0%, var(--primary-purple) 100%);
+    color: var(--text-light);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    align-items: start;
+    gap: 2.5rem;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    margin-bottom: 1rem;
+    color: var(--primary-yellow);
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section li {
+    margin-bottom: 0.6rem;
+}
+
+.footer-section a {
+    color: var(--text-light);
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: var(--primary-yellow);
+}
+
+.footer-contact li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    overflow-wrap: anywhere;
+}
+
+.footer-contact i {
+    flex-shrink: 0;
+    width: 1.25rem;
+    text-align: center;
+    color: var(--primary-yellow);
+}
+
+.social-links {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-3px);
+    border-color: var(--primary-yellow);
+    background: var(--primary-yellow);
+    color: var(--dark-purple);
+}
+
+.footer-bottom {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+}
+
+.footer-credit {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* ---------- Testimonials and call-to-action (not used on the page yet) ---------- */
+.testimonials-section {
+    background-color: var(--bg-secondary);
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.testimonial-card {
+    padding: 2rem;
+    border: 2px solid var(--light-purple);
+    border-radius: 15px;
+    background: var(--bg-primary);
+    box-shadow: 0 4px 20px rgba(106, 13, 173, 0.1);
+    transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-yellow);
+    box-shadow: 0 8px 30px rgba(106, 13, 173, 0.2);
+}
+
+.testimonial-card p {
+    margin-bottom: 1rem;
+    font-style: italic;
+    color: var(--text-secondary);
+}
+
+.testimonial-author {
+    font-weight: 700;
+    color: var(--primary-purple);
+}
+
+.testimonial-author span {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--text-secondary);
+}
+
+.cta-section {
+    padding: 4rem 0;
+    background: linear-gradient(135deg, var(--primary-purple) 0%, var(--primary-yellow) 100%);
+    color: var(--text-light);
+    text-align: center;
+}
+
+.cta-section h2 {
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+    color: var(--text-light);
+}
+
+.cta-section p {
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    font-size: 1.2rem;
+}
+
+.cta-section .btn {
+    background: var(--text-light);
+    color: var(--primary-purple);
+}
+
+.cta-section .btn:hover {
+    background: var(--primary-purple);
+    color: var(--text-light);
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+    .main-navigation ul {
+        column-gap: 0.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        gap: 0.75rem;
+    }
+
+    .logo-section {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .school-info h1 {
+        font-size: 1.5rem;
+        line-height: 1.3;
+    }
+
+    .main-navigation {
+        width: 100%;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+    }
+
+    /* The menu only collapses when script.js has added the button */
+    .has-nav-toggle .main-navigation {
+        display: none;
+        padding: 0.5rem;
+        border-radius: 15px;
+    }
+
+    .has-nav-toggle.nav-open .main-navigation {
+        display: block;
+    }
+
+    .has-nav-toggle .main-navigation ul {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: 0.25rem;
+    }
+
+    .has-nav-toggle .main-navigation a {
+        display: block;
+        margin: 0;
+        text-align: center;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .hero-content h2,
+    .section-header h2 {
+        font-size: 2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .admissions-content,
+    .location-content,
+    .events-grid,
+    .gallery-grid,
+    .contact-grid,
+    .testimonial-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .news-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .admission-buttons {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    section,
+    .academic-section {
+        padding: 2rem 0;
+    }
+
+    .about-grid,
+    .academic-grid,
+    .news-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .logo-section {
+        gap: 0.75rem;
+    }
+
+    .school-crest img {
+        height: 56px;
+    }
+
+    .school-info h1 {
+        font-size: 1.1rem;
+    }
+
+    .hero-content h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Short screens (phones held sideways): stop the header covering the page */
+@media (max-height: 500px) {
+    .site-header {
+        position: static;
+    }
+}
