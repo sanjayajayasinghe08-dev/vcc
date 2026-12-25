@@ -151,6 +151,7 @@ section {
 }
 
 .school-crest {
+    flex-shrink: 0; /* keeps a long school name from squashing the logo on phones */
     color: var(--primary-yellow);
     animation: pulse 2s infinite;
 }
